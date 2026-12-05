@@ -58,6 +58,7 @@ Every link here has been used in a real engagement or evaluated against one. The
 - [Clay](https://www.clay.com/) — orchestration platform for data enrichment waterfalls and outbound research. The current darling for GTM engineers.
 - [Unify](https://www.unifygtm.com/) — orchestration platform with similar capabilities, AI-first positioning.
 - [Cargo](https://getcargo.io/) — orchestration platform, GTM engineer-friendly.
+- [FairValid](https://fairvalid.com/) — email verification and FairMatch B2B contact discovery with shared credits; [API and MCP setup](https://fairvalid.com/help/mcp).
 - [FullEnrich](https://www.fullenrich.com/) — data enrichment waterfall as a service.
 - [Lusha](https://www.lusha.com/) — contact discovery, often used as a waterfall source.
 - [Hunter](https://hunter.io/) — email finder, often used as a waterfall source.
