@@ -41,6 +41,7 @@ Every link here has been used in a real engagement or evaluated against one. The
 
 - [6sense](https://6sense.com/) — predictive ABM with intent data. Strong on buying-stage classification when configured well.
 - [Demandbase](https://www.demandbase.com/) — the other major predictive ABM platform.
+- [FundedThisWeek](https://fundedthisweek.com/data/) — daily U.S. SEC EDGAR Form D operating startup funding triggers with pooled fund noise stripped, verified domains, and open ATS roles, ready for Clay waterfalls via free CSV/JSON previews and MCP.
 - [Bombora](https://bombora.com/) — third-party intent data. Often surfaced inside 6sense and Demandbase as a contributing signal.
 - [G2 Buyer Intent](https://www.g2.com/products/g2-buyer-intent/take-tour) — first-party signals from G2 category pages and product profiles.
 - [TrustRadius Intent](https://www.trustradius.com/vendor-products/intent-data) — similar pattern from TrustRadius.
