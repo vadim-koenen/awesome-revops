@@ -61,6 +61,7 @@ Every link here has been used in a real engagement or evaluated against one. The
 - [FullEnrich](https://www.fullenrich.com/) — data enrichment waterfall as a service.
 - [Lusha](https://www.lusha.com/) — contact discovery, often used as a waterfall source.
 - [Hunter](https://hunter.io/) — email finder, often used as a waterfall source.
+- [Leadsets](https://www.leadsets.ai) — B2B contact data API and remote MCP server for AI agents: people and company search, enrichment and email verification, with flat monthly pricing.
 
 ## Routing, scoring, and orchestration
 
