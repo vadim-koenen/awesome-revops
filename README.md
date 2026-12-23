@@ -50,6 +50,7 @@ Every link here has been used in a real engagement or evaluated against one. The
 - [Salesloft](https://salesloft.com/) — sales engagement and rep workflow. Industry default for outbound.
 - [Outreach](https://www.outreach.io/) — the other half of the duopoly.
 - [Apollo](https://www.apollo.io/) — sales engagement with built-in prospecting database. Strong fit for smaller teams.
+- [Autotouch AI](https://www.autotouch.ai/) — AI-first sales engagement combining Research Tables, 5-provider email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP.
 
 ## Data enrichment and contact discovery
 
