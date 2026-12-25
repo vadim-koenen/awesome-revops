@@ -50,6 +50,7 @@ Every link here has been used in a real engagement or evaluated against one. The
 - [Salesloft](https://salesloft.com/) — sales engagement and rep workflow. Industry default for outbound.
 - [Outreach](https://www.outreach.io/) — the other half of the duopoly.
 - [Apollo](https://www.apollo.io/) — sales engagement with built-in prospecting database. Strong fit for smaller teams.
+- [LinkedCamp](https://www.linkedcamp.com/) — LinkedIn and email sequences with a unified inbox, client sub-accounts, an API and an MCP server. Aimed at lead gen agencies and small outbound teams.
 
 ## Data enrichment and contact discovery
 
